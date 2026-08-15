@@ -1,0 +1,6 @@
+.env
+signal.txt
+jarvis_is_talking.lock
+temp.wav
+*.pyc
+__pycache__/
